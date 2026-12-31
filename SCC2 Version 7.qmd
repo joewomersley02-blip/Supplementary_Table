@@ -1,0 +1,918 @@
+---
+title: "What neighbourhood, patient, and bystander characteristics are associated with bystander automatic external defibrillator use prior to emergency medical service arrival and clinical outcomes in adults and children with OHCA? A scoping review"
+author: "U5603534"
+format:
+  pdf:
+    pdf-engine: xelatex
+    mainfont: "Arial"
+    fontsize: 11pt
+    linestretch: 1.5
+    colorlinks: true
+    linkcolor: blue
+    citecolor: blue
+    urlcolor: blue
+    link-citations: true
+    keep-tex: true
+    include-in-header:
+      - file: breakable-table.tex
+      - text: |
+          \usepackage{caption}
+          \captionsetup{justification=raggedright,singlelinecheck=false}
+          \setlength{\LTpost}{-5pt}
+          \usepackage{fancyhdr}
+          \pagestyle{fancy}
+          \fancyhf{}
+          \fancyfoot[C]{\raisebox{-15mm}{\thepage}}
+          \renewcommand{\headrulewidth}{0pt}
+          \renewcommand{\footrulewidth}{0pt}
+          \fancypagestyle{plain}{
+            \fancyhf{}
+            \fancyfoot[C]{\raisebox{-15mm}{\thepage}}
+            \renewcommand{\headrulewidth}{0pt}
+            \renewcommand{\footrulewidth}{0pt}
+          }
+bibliography: references.bib
+csl: vancouver.csl
+tbl-cap-location: bottom
+editor: visual
+---
+
+\bigskip
+
+\bigskip
+
+## Dec 2026
+
+\bigskip
+
+\bigskip
+
+\bigskip
+
+## Abstract Word Count: 322
+
+\bigskip
+
+\bigskip
+
+\bigskip
+
+## Main Text Word Count: 3298
+
+\newpage
+
+```{=tex}
+\begin{spacing}{1.2}
+```
+# Abstract
+
+**Background:** Rapid defibrillation with automated external defibrillators (AEDs) is critical to improving survival following out-of-hospital cardiac arrests (OHCA). Despite this, bystander AED use remains low and significant differences in bystander AED use and associated clinical outcomes have been observed across neighbourhood, patient and bystander demographics.
+
+\bigskip
+
+**Aim:** To systematically map the existing literature about how neighbourhood, patient, and bystander characteristics are associated with bystander AED use and clinical outcomes prior to emergency medical services arrival in adults and children following OHCA.
+
+\bigskip
+
+**Methods:** A search was conducted across Medline, Embase, Cochrane and Web of Science (from database inception to 22/09/2026). All papers identified were imported into the Rayyan systematic review software; duplicates were removed; title and abstract screening was performed by one reviewer; and full texts of relevant articles were assessed for eligibility.
+
+\bigskip
+
+**Results:** I screened 6,201 titles and identified 48 articles: two were secondary analyses, and all others were observational studies. Most studies reported lower bystander AED use among females. Bystander AED use was higher in younger adults, and increasing age was also associated with lower odds of return of spontaneous circulation and survival to hospital discharge. Bystander AED use was also consistently lower in Black and Hispanic neighbourhoods than White neighbourhoods, and communities with higher racial/ethnic minority residents experienced poorer clinical outcomes. Despite inconsistent bystander AED use across the rural-urban divide, survival outcomes were lower in rural areas. Higher rates of bystander AED use and better clinical outcomes were associated with lower poverty, higher income, higher educational attainment, and lower unemployment.
+
+\bigskip
+
+**Conclusion:** Female sex, older adults, younger children, family-member witnessed, black and Hispanic neighbourhoods, higher poverty, lower incomes, lower educational attainment, and higher unemployment were associated with lower bystander AED use and worse clinical outcomes. However, heterogeneity in study designs and reported outcomes led to little consensus. Optimising cardiopulmonary resuscitation training within these neighbourhoods, expanding the use of female mannequins in training, and AED distribution are needed to improve AED use.
+
+```{=tex}
+\end{spacing}
+```
+\newpage
+
+# Background
+
+Out-of-hospital cardiac arrest (OHCA) is one of the leading causes of death across the world [@marijonLancetCommissionReduce2023]. Around 1 in 10 patients who have an OHCA survive to hospital discharge [@nishiyamaCharacteristicsOutofhospitalCardiac2025; @grasnerSurvivalOutofhospitalCardiac2020; @yanGlobalSurvivalRate2020]. Rapid defibrillation is critical to improving patient outcomes, as survival is highly dependent on the time delay between collapse and initiation of treatment [@drennanEffectTimeDefibrillation2014; @demaioOptimalDefibrillationResponse2003; @olasveengenAdultBasicLife2020]. Automatic external defibrillators (AEDs) allow the delivery of an electric shock to patients following OHCA, and public access defibrillation (PAD) refers to bystander use of public-access AEDs before Emergency Medical Services (EMS) [@perkinsEuropeanResuscitationCouncil2015; @yeungAEDTrainingIts2011; @holmbergBystanderAutomatedExternal2017; @nehmeTrendsSurvivalOutofhospital2019]. Prompt PAD in public OHCAs is associated with very high survival, with studies now suggesting that survival rates can be as high as 70% if defibrillation occurs within 2 minutes of collapse [@blomImprovedSurvivalOutofhospital2014; @smithOutofhospitalCardiacArrest2015; @grubicn.BystanderinitiatedCardiopulmonaryResuscitation2022; @chatterjeeIncidenceMechanismOutcomes2021; @deakinUnderutilisationPublicAccess2018; @smithBarriersFacilitatorsPublic2017; @mtImprovedSurvivalOutofhospital2014]. Consequently, coordinated PAD strategies are recognised by the International Liaison Committee on Resuscitation (ILCOR) in its guidance as an important approach to improving outcomes following an OHCA [@brooksOptimizingOutcomesOutofHospital2022]. Despite this, bystander AED use remains low, typically below 3% [@nishiyamaThreeyearTrendsOutofhospital2023], and significant differences in bystander AED use and associated clinical outcomes have been observed across neighbourhood, patient and bystander demographics, including sex, ethnicity, and socioeconomic status [@weisfeldtSurvivalApplicationAutomatic2010; @hawkesEpidemiologyOutcomesOutofhospital2017; @buickImprovingTemporalTrends2018; @boultonHealthInequitiesOutofhospital2022]. This scoping review aims to systematically map the existing literature about how neighbourhood, patient, and bystander characteristics are associated with bystander AED use and clinical outcomes prior to EMS arrival in adults and children with OHCA. Ultimately, this will inform policy and public health strategies to address these disparities and improve OHCA outcomes.
+
+# Methods
+
+This scoping review followed the Joanna Briggs Institute (JBI) methodology and reports in line with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews (PRISMA-ScR) [@petersScopingReviews2024; @triccoPRISMAExtensionScoping2018]. The review protocol was not prospectively registered. No ethical approval was required.
+
+## Eligibility criteria
+
+In line with JBI recommendations, our research question was structured using the population, concept, and context (PCC) format [@petersScopingReviews2024] \hyperref[tbl-pcc]{Table 1}.
+
+```{=tex}
+\begin{table}[htbp]
+\centering
+
+\begin{tabular}{|p{0.28\linewidth}|p{0.66\linewidth}|}
+\hline
+PCC & Description \\
+\hline
+Population & Humans of any age who had an OHCA and had AED use by bystanders and those who witnessed an OHCA and participated in AED use. \\
+\hline
+Concept & Neighbourhood, patient, and bystander characteristics affecting the use of AED by bystanders and associated clinical outcomes. \\
+\hline
+Context & Out-of-hospital settings before the arrival of emergency services. \\
+\hline
+\end{tabular}
+
+\caption{This table summaries the Population, Concept, and Context that formed the foundation of this scoping review.}
+\label{tbl-pcc}
+
+\end{table}
+```
+The term "bystanders" included members of the public, including healthcare professionals who were 'off duty'/acting outside their professional roles, or remote citizen/volunteer responders activated to the scene. "AED use" could include application of an AED +/- defibrillation. Where studies clearly differentiated between application of an AED and defibrillation using that AED, this was reported; in other cases, where AED use was reported using differing terminology or was undefined, it was grouped under the term 'bystander AED use'.
+
+I included peer-reviewed primary research articles published with an English abstract that examined patient, bystander and neighbourhood factors influencing bystander AED use. Primary studies included; randomised controlled trials, case-control studies, prospective and retrospective studies, and cross-sectional studies. Existing review articles were excluded, but relevant articles from their references list were considered for inclusion. Expert opinions, commentaries, abstracts, presentations, non-primary research, simulation or skill-based studies, and animal studies were also excluded. No restrictions were applied based on publication date, full text, age, or sex.
+
+## Search and information sources
+
+In collaboration with my supervisor and an information specialist at the University of Warwick, key search terms and MeSH subject headings were identified for developing a systematic database search strategy. This search was conducted across Medline, Embase, Cochrane and Web of Science from database inception to 22 September 2026. The searches are available in the electronic [Supplementary Material](#sec-supplementary). A single iteration backwards and forwards citation search of the included studies was conducted following the TARCiS guidance statement [@hirtGuidanceTerminologyApplication2024] using the SpiderCite tool available via the Evidence Review Accelerator [@clarkFullSystematicReview2020]. All studies identified were imported into the Rayyan systematic review software, and duplicates were removed using its automated tool [@ouzzaniRayyanWebMobile2016]. Title and abstract screening was performed by one reviewer. Full texts of relevant articles were then retrieved and assessed against the inclusion criteria.
+
+## Data charting and synthesis
+
+Data charting was iterative, with one reviewer extracting data from each evidence source. I extracted the following into a data extraction table: study details, population and setting, AED use definition, and outcome measured. I present a narrative synthesis to summarise our findings on the neighbourhood, patient, and bystander characteristics associated with bystander AED use and clinical outcomes prior to EMS arrival in adults and children with OHCA.
+
+# Results
+
+A total of 9006 articles were identified from the search strategy. After removal of 3,005 duplicates, 6,201 articles were screened. 74 articles were identified for full-text review. 26 were excluded after full-text screening, leaving 48 articles: 46 from the database search [@paratzSexDisparitiesBystander2024; @yamaguchiAutomatedExternalDefibrillator2026; @starksAssociationNeighborhoodDemographics2017; @andersenl.w.NeighborhoodCharacteristicsBystander2018; @barryBystanderDefibrillationOutofhospital2024; @mastersonUrbanRuralDifferences2015; @riosMeasuringDisparitiesOut2025; @barryOutofHospitalCardiacArrest2025; @bernardinSocialDeterminantsHealth2024; @kiguchiPublicAccessDefibrillationSurvival2019; @prasongsukarnSexbasedDisparitiesBystander2026; @makinoFactorsAssociatedAutomated2026; @awadExaminingAssociationEthnicity2024; @fujieDispatcherInstructionsFacilitate2014; @el-assaadAutomatedExternalDefibrillator2018; @grunauPublicAccessDefibrillators2020; @kiyoharaGenderDisparitiesApplication2020; @mateo-rodriguezPersistentGenderGaps2022; @finneyRuralUrbanOutofhospital2023; @youngstromCommunitylevelBystanderTreatment2024; @liuGenderDisparitiesOutofhospital2025; @munotBystanderCardiopulmonaryResuscitation2024; @blewerSexDifferencesReceipt2024; @suzukiLeftdigitBiasOuthospital2024; @toddUnderuseBystanderDefibrillation2026; @griffisCharacteristicsOutcomesAED2020; @jadhavGenderLocationDisparities2021; @huebingerCommunityDisparitiesOut2021; @grubicn.BystanderinitiatedCardiopulmonaryResuscitation2022; @riyapanComparisonPrehospitalManagement2023; @gregersAssociationDegreeUrbanization2023; @toyj.RacialEthnicDisparities2023; @rajand.OutcomesOutofhospitalCardiac2023; @ishiim.SexAgeBasedDisparities2023; @suttonRacialEthnicDisparities2023; @nikonowiczp.RuralCardiacArrest2024; @nakagawaFactorsAssociatedProvision2024; @smitha.RealityRuralityUnderstanding2024; @puRacialEthnicDisparities2024; @thompsonGenderDifferencesDefibrillator2025; @kijimaFactorsAssociatedApplication2026; @sheikha.p.BystanderInterventionsSurvival2026; @huebingerr.SexAgeBasedDisparities2026; @omatsuBystanderPlacementAutomated2026; @bernardinDisparitiesPediatricOutofHospital2026; @brownHealthInequalitiesOutofhospital2026] and 2 from bibliomining [@johnsonDemographicsBystanderCPR2014; @bokmanImprovingBystanderAutomated2026] \hyperref[fig-prisma]{Figure 1}.
+
+## Characteristics of the included articles
+
+Details from included studies can be found in \hyperref[tbl-characteristics]{Table 2}. Given the size of the review, a more detailed analysis is available in the [Supplementary Table](#Tbl-supplementary). Two studies were secondary analyses [@thompsonGenderDifferencesDefibrillator2025; @johnsonDemographicsBystanderCPR2014], with all others being observational studies [@prasongsukarnSexbasedDisparitiesBystander2026; @kiguchiPublicAccessDefibrillationSurvival2019; @bernardinSocialDeterminantsHealth2024; @omatsuBystanderPlacementAutomated2026; @bernardinDisparitiesPediatricOutofHospital2026; @barryBystanderDefibrillationOutofhospital2024; @barryOutofHospitalCardiacArrest2025; @toyj.RacialEthnicDisparities2023; @paratzSexDisparitiesBystander2024; @bokmanImprovingBystanderAutomated2026; @nakagawaFactorsAssociatedProvision2024; @kijimaFactorsAssociatedApplication2026; @kiyoharaGenderDisparitiesApplication2020; @awadExaminingAssociationEthnicity2024; @grunauPublicAccessDefibrillators2020; @jadhavGenderLocationDisparities2021; @huebingerr.SexAgeBasedDisparities2026; @brownHealthInequalitiesOutofhospital2026; @sheikha.p.BystanderInterventionsSurvival2026; @puRacialEthnicDisparities2024; @smitha.RealityRuralityUnderstanding2024; @nikonowiczp.RuralCardiacArrest2024; @suttonRacialEthnicDisparities2023; @rajand.OutcomesOutofhospitalCardiac2023; @riyapanComparisonPrehospitalManagement2023; @grubicn.BystanderinitiatedCardiopulmonaryResuscitation2022; @huebingerCommunityDisparitiesOut2021; @suzukiLeftdigitBiasOuthospital2024; @youngstromCommunitylevelBystanderTreatment2024; @finneyRuralUrbanOutofhospital2023; @fujieDispatcherInstructionsFacilitate2014; @riosMeasuringDisparitiesOut2025; @mastersonUrbanRuralDifferences2015; @andersenl.w.NeighborhoodCharacteristicsBystander2018; @starksAssociationNeighborhoodDemographics2017; @munotBystanderCardiopulmonaryResuscitation2024; @liuGenderDisparitiesOutofhospital2025; @mateo-rodriguezPersistentGenderGaps2022; @blewerSexDifferencesReceipt2024; @toddUnderuseBystanderDefibrillation2026; @ishiim.SexAgeBasedDisparities2023; @griffisCharacteristicsOutcomesAED2020; @yamaguchiAutomatedExternalDefibrillator2026; @el-assaadAutomatedExternalDefibrillator2018; @makinoFactorsAssociatedAutomated2026; @gregersAssociationDegreeUrbanization2023]. Nineteen studies reported on adults (≥18 years) [@prasongsukarnSexbasedDisparitiesBystander2026; @kiguchiPublicAccessDefibrillationSurvival2019; @toyj.RacialEthnicDisparities2023; @bokmanImprovingBystanderAutomated2026; @awadExaminingAssociationEthnicity2024; @puRacialEthnicDisparities2024; @nikonowiczp.RuralCardiacArrest2024; @suttonRacialEthnicDisparities2023; @rajand.OutcomesOutofhospitalCardiac2023; @riyapanComparisonPrehospitalManagement2023; @grubicn.BystanderinitiatedCardiopulmonaryResuscitation2022; @huebingerCommunityDisparitiesOut2021; @suzukiLeftdigitBiasOuthospital2024; @youngstromCommunitylevelBystanderTreatment2024; @riosMeasuringDisparitiesOut2025; @starksAssociationNeighborhoodDemographics2017; @liuGenderDisparitiesOutofhospital2025; @thompsonGenderDifferencesDefibrillator2025; @blewerSexDifferencesReceipt2024] and five studies reported on paediatric patients (\<18 years)[@yamaguchiAutomatedExternalDefibrillator2026; @bernardinSocialDeterminantsHealth2024; @bernardinDisparitiesPediatricOutofHospital2026; @el-assaadAutomatedExternalDefibrillator2018; @griffisCharacteristicsOutcomesAED2020]. Twenty-four studies either did not specify age requirements in their inclusion criteria or included both paediatric and adult populations [@omatsuBystanderPlacementAutomated2026; @barryBystanderDefibrillationOutofhospital2024; @barryOutofHospitalCardiacArrest2025; @johnsonDemographicsBystanderCPR2014; @paratzSexDisparitiesBystander2024; @nakagawaFactorsAssociatedProvision2024; @kijimaFactorsAssociatedApplication2026; @kiyoharaGenderDisparitiesApplication2020; @makinoFactorsAssociatedAutomated2026; @grunauPublicAccessDefibrillators2020; @jadhavGenderLocationDisparities2021; @huebingerr.SexAgeBasedDisparities2026; @brownHealthInequalitiesOutofhospital2026; @sheikha.p.BystanderInterventionsSurvival2026; @smitha.RealityRuralityUnderstanding2024; @gregersAssociationDegreeUrbanization2023; @finneyRuralUrbanOutofhospital2023; @fujieDispatcherInstructionsFacilitate2014; @mastersonUrbanRuralDifferences2015; @andersenl.w.NeighborhoodCharacteristicsBystander2018; @munotBystanderCardiopulmonaryResuscitation2024; @mateo-rodriguezPersistentGenderGaps2022; @toddUnderuseBystanderDefibrillation2026; @ishiim.SexAgeBasedDisparities2023].
+
+```{r}
+#| label: fig-prisma
+#| fig-cap: "PRISMA-ScR flow diagram of the scoping review process [@pagePRISMA2020Statement2021]"
+#| echo: false
+#| warning: false
+#| message: false
+
+library(PRISMA2020)
+
+
+medline_results <- 1271
+embase_results <- 3817
+web_of_science_results <- 2228
+cochrane_results <- 83
+
+spidercite_results <- 1801
+systematic_review_results <- 6
+
+database_results <-
+  medline_results +
+  embase_results +
+  web_of_science_results +
+  cochrane_results
+
+total_results <-
+  database_results +
+  spidercite_results +
+  systematic_review_results
+
+
+duplicates_removed <- 3005
+
+records_screened <-
+  total_results - duplicates_removed
+
+records_excluded <- 6127
+
+reports_sought <-
+  records_screened - records_excluded
+
+reports_not_retrieved <- 0
+
+reports_assessed <-
+  reports_sought - reports_not_retrieved
+
+
+
+other_results <-
+  spidercite_results +
+  systematic_review_results
+
+database_breakdown <- paste0(
+  "MEDLINE, ", medline_results, "; ",
+  "Embase, ", embase_results, "; ",
+  "Web of Science, ", web_of_science_results, "; ",
+  "Cochrane, ", cochrane_results
+)
+
+other_breakdown <- paste0(
+  "SpiderCite bibliomining, ", spidercite_results, "; ",
+  "Relevant systematic reviews, ", systematic_review_results
+)
+
+
+exclusion_reasons <- paste0(
+  "Wrong population, 1; ",
+  "Wrong outcome, 11; ",
+  "Wrong setting, 8; ",
+  "Wrong study design, 1; ",
+  "Abstract only, 4; ", 
+  "Duplicate, 1"
+)
+
+
+
+sources_included <-
+  reports_assessed - (1 + 11 + 8 + 1 + 4 + 1)
+
+
+
+csvFile <- system.file(
+  "extdata",
+  "PRISMA.csv",
+  package = "PRISMA2020"
+)
+
+prisma <- read.csv(
+  csvFile,
+  stringsAsFactors = FALSE
+)
+
+
+
+set_prisma <- function(data, variable, value) {
+
+  rows <- which(
+    !is.na(data$data) &
+      data$data == variable
+  )
+
+  data[rows, "n"] <- value
+
+  data
+}
+
+
+
+prisma <- set_prisma(prisma, "database_results", database_results)
+prisma <- set_prisma(prisma, "database_specific_results", database_breakdown)
+
+# The "registers" slot is used to hold the other methods
+prisma <- set_prisma(prisma, "register_results", other_results)
+prisma <- set_prisma(prisma, "register_specific_results", other_breakdown)
+
+
+prisma <- set_prisma(
+  prisma,
+  "duplicates",
+  duplicates_removed
+)
+
+prisma <- set_prisma(
+  prisma,
+  "excluded_automatic",
+  NA_character_
+)
+
+prisma <- set_prisma(
+  prisma,
+  "excluded_other",
+  NA_character_
+)
+
+prisma <- set_prisma(
+  prisma,
+  "records_screened",
+  records_screened
+)
+
+prisma <- set_prisma(
+  prisma,
+  "records_excluded",
+  records_excluded
+)
+
+prisma <- set_prisma(
+  prisma,
+  "dbr_sought_reports",
+  reports_sought
+)
+
+prisma <- set_prisma(
+  prisma,
+  "dbr_notretrieved_reports",
+  reports_not_retrieved
+)
+
+prisma <- set_prisma(
+  prisma,
+  "dbr_assessed",
+  reports_assessed
+)
+
+prisma <- set_prisma(
+  prisma,
+  "dbr_excluded",
+  exclusion_reasons
+)
+prisma <- set_prisma(
+  prisma,
+  "new_studies",
+  sources_included
+)
+
+prisma <- set_prisma(
+  prisma,
+  "new_reports",
+  NA_character_
+)
+
+
+set_boxtext <- function(data, variable, text) {
+
+  rows <- which(
+    !is.na(data$data) &
+      data$data == variable
+  )
+
+  if (length(rows) > 0) {
+    data[rows, "boxtext"] <- text
+  }
+
+  data
+}
+
+prisma <- set_boxtext(
+  prisma,
+  "database_results",
+  "\nDatabases"
+)
+
+
+prisma <- set_boxtext(
+  prisma,
+  "register_results",
+  "\nOther methods"
+)
+
+
+prisma$boxtext[which(prisma$box == "newstud")] <-
+  "Identification of sources of evidence via databases and other methods"
+
+prisma <- set_boxtext(
+  prisma,
+  "new_studies",
+  "Studies included in review"
+)
+
+
+prisma_data <- PRISMA_data(prisma)
+
+flow <- PRISMA_flowdiagram(
+  prisma_data,
+  interactive = FALSE,
+  previous = FALSE,
+  other = FALSE,
+  detail_databases = TRUE,
+  detail_registers = TRUE,
+  fontsize = 9,
+  side_boxes = FALSE
+)
+
+flow$x$diagram <- sub(
+  "Records identified from:",
+  "Records identified through 2026 search:",
+  flow$x$diagram,
+  fixed = TRUE
+)
+
+
+DiagrammeRsvg::export_svg(flow) |>
+  charToRaw() |>
+  rsvg::rsvg_png(
+    file = "prisma_flow.png",
+    width = 2400
+  )
+
+knitr::include_graphics("prisma_flow.png")
+```
+
+## Sex Differences
+
+Twenty nine studies reported rates of bystander AED use between males and females [@prasongsukarnSexbasedDisparitiesBystander2026; @kiguchiPublicAccessDefibrillationSurvival2019; @yamaguchiAutomatedExternalDefibrillator2026; @bernardinSocialDeterminantsHealth2024; @omatsuBystanderPlacementAutomated2026; @bernardinDisparitiesPediatricOutofHospital2026; @barryBystanderDefibrillationOutofhospital2024; @barryOutofHospitalCardiacArrest2025; @toyj.RacialEthnicDisparities2023; @johnsonDemographicsBystanderCPR2014; @paratzSexDisparitiesBystander2024; @bokmanImprovingBystanderAutomated2026; @nakagawaFactorsAssociatedProvision2024; @kijimaFactorsAssociatedApplication2026; @kiyoharaGenderDisparitiesApplication2020; @el-assaadAutomatedExternalDefibrillator2018; @makinoFactorsAssociatedAutomated2026; @andersenl.w.NeighborhoodCharacteristicsBystander2018; @grunauPublicAccessDefibrillators2020; @jadhavGenderLocationDisparities2021; @huebingerr.SexAgeBasedDisparities2026; @munotBystanderCardiopulmonaryResuscitation2024; @liuGenderDisparitiesOutofhospital2025; @mateo-rodriguezPersistentGenderGaps2022; @blewerSexDifferencesReceipt2024; @toddUnderuseBystanderDefibrillation2026; @ishiim.SexAgeBasedDisparities2023; @thompsonGenderDifferencesDefibrillator2025; @griffisCharacteristicsOutcomesAED2020]. Six reported no association [@prasongsukarnSexbasedDisparitiesBystander2026; @yamaguchiAutomatedExternalDefibrillator2026; @bernardinDisparitiesPediatricOutofHospital2026; @barryOutofHospitalCardiacArrest2025; @andersenl.w.NeighborhoodCharacteristicsBystander2018; @munotBystanderCardiopulmonaryResuscitation2024], seven reported significantly decreased odds in females [@toyj.RacialEthnicDisparities2023; @johnsonDemographicsBystanderCPR2014; @paratzSexDisparitiesBystander2024; @bokmanImprovingBystanderAutomated2026; @nakagawaFactorsAssociatedProvision2024; @huebingerr.SexAgeBasedDisparities2026; @toddUnderuseBystanderDefibrillation2026] and three studies reported increased odds in females [@omatsuBystanderPlacementAutomated2026; @barryBystanderDefibrillationOutofhospital2024; @kijimaFactorsAssociatedApplication2026].
+
+Eleven studies reported on differences in clinical outcomes between male and females in OHCAs [@yamaguchiAutomatedExternalDefibrillator2026; @mateo-rodriguezPersistentGenderGaps2022; @ishiim.SexAgeBasedDisparities2023; @thompsonGenderDifferencesDefibrillator2025; @bernardinDisparitiesPediatricOutofHospital2026; @liuGenderDisparitiesOutofhospital2025; @munotBystanderCardiopulmonaryResuscitation2024; @barryOutofHospitalCardiacArrest2025; @el-assaadAutomatedExternalDefibrillator2018; @grunauPublicAccessDefibrillators2020; @blewerSexDifferencesReceipt2024]. Two studies reported females had lower rates of survival with favourable neurological outcomes [@mateo-rodriguezPersistentGenderGaps2022; @thompsonGenderDifferencesDefibrillator2025] and one study found no association [@yamaguchiAutomatedExternalDefibrillator2026]. One study reported females had lower rates of survival to discharge compared to males @thompsonGenderDifferencesDefibrillator2025, and three others reported no association [@barryOutofHospitalCardiacArrest2025; @munotBystanderCardiopulmonaryResuscitation2024; @mateo-rodriguezPersistentGenderGaps2022]. One study reported females had significantly lower odds of return of spontaneous circulation (ROSC) compared to males [@liuGenderDisparitiesOutofhospital2025] and two found no association [@bernardinDisparitiesPediatricOutofHospital2026; @thompsonGenderDifferencesDefibrillator2025].
+
+## Age
+
+Twenty-two studies reported differences in bystander AED use across different ages [@kiguchiPublicAccessDefibrillationSurvival2019; @yamaguchiAutomatedExternalDefibrillator2026; @bernardinSocialDeterminantsHealth2024; @omatsuBystanderPlacementAutomated2026; @bernardinDisparitiesPediatricOutofHospital2026; @barryBystanderDefibrillationOutofhospital2024; @barryOutofHospitalCardiacArrest2025; @johnsonDemographicsBystanderCPR2014; @toyj.RacialEthnicDisparities2023; @bokmanImprovingBystanderAutomated2026; @nakagawaFactorsAssociatedProvision2024; @kijimaFactorsAssociatedApplication2026; @el-assaadAutomatedExternalDefibrillator2018; @makinoFactorsAssociatedAutomated2026; @awadExaminingAssociationEthnicity2024; @jadhavGenderLocationDisparities2021; @riyapanComparisonPrehospitalManagement2023; @suzukiLeftdigitBiasOuthospital2024; @andersenl.w.NeighborhoodCharacteristicsBystander2018; @toddUnderuseBystanderDefibrillation2026; @ishiim.SexAgeBasedDisparities2023; @griffisCharacteristicsOutcomesAED2020]. Three studies reported no significant differences in odds of bystander AED use with increasing age [@omatsuBystanderPlacementAutomated2026; @barryOutofHospitalCardiacArrest2025; @toyj.RacialEthnicDisparities2023]. One study reported increasing age was associated with significantly higher odds of bystander AED use [@awadExaminingAssociationEthnicity2024] and two studies reported that increasing age was associated with significantly lower odds of bystander AED use [@barryBystanderDefibrillationOutofhospital2024; @toddUnderuseBystanderDefibrillation2026].
+
+Two studies reported increasing age was associated with lower odds of survival to hospital discharge and ROSC [@liuGenderDisparitiesOutofhospital2025; @barryOutofHospitalCardiacArrest2025].
+
+Four paediatric studies reported significantly lower odds of bystander AED pad placement in their younger paediatric cohorts compared with older cohorts [@yamaguchiAutomatedExternalDefibrillator2026; @bernardinDisparitiesPediatricOutofHospital2026; @johnsonDemographicsBystanderCPR2014; @el-assaadAutomatedExternalDefibrillator2018]. Three studies reported patients who had bystander AED use tended to be younger than those who did not [@kiguchiPublicAccessDefibrillationSurvival2019; @nakagawaFactorsAssociatedProvision2024; @kijimaFactorsAssociatedApplication2026]. Two studies found that patients aged ≥65 years had lower odds of bystander AED use than those aged 19-64 years [@nakagawaFactorsAssociatedProvision2024; @kijimaFactorsAssociatedApplication2026]. Three studies reported no significant differences in odds of AED use when comparing across several different age groups [@andersenl.w.NeighborhoodCharacteristicsBystander2018; @riyapanComparisonPrehospitalManagement2023; @bokmanImprovingBystanderAutomated2026].
+
+Three studies reported no significant age-related differences in odds of favourable neurological outcomes [@yamaguchiAutomatedExternalDefibrillator2026; @el-assaadAutomatedExternalDefibrillator2018; @riyapanComparisonPrehospitalManagement2023]. Two studies reported poorer outcomes among younger children, with lower odds of ROSC in those aged 0--2 vs 12--17 years @bernardinDisparitiesPediatricOutofHospital2026 and the lowest prevalence of ROSC and survival among those aged 1--8 years @johnsonDemographicsBystanderCPR2014.
+
+## Race/Ethnicity
+
+Seventeen studies reported bystander AED use according to patient race/ethnicity and the racial composition of communities [@bernardinSocialDeterminantsHealth2024; @bernardinDisparitiesPediatricOutofHospital2026; @johnsonDemographicsBystanderCPR2014; @toyj.RacialEthnicDisparities2023; @el-assaadAutomatedExternalDefibrillator2018; @awadExaminingAssociationEthnicity2024; @suttonRacialEthnicDisparities2023; @bokmanImprovingBystanderAutomated2026; @rajand.OutcomesOutofhospitalCardiac2023; @puRacialEthnicDisparities2024; @toddUnderuseBystanderDefibrillation2026; @sheikha.p.BystanderInterventionsSurvival2026; @huebingerCommunityDisparitiesOut2021; @youngstromCommunitylevelBystanderTreatment2024; @riosMeasuringDisparitiesOut2025; @andersenl.w.NeighborhoodCharacteristicsBystander2018; @starksAssociationNeighborhoodDemographics2017]. One study reported significantly lower odds of bystander AED use among Black patients compared with White patients @johnsonDemographicsBystanderCPR2014. Two studies found no significant association [@el-assaadAutomatedExternalDefibrillator2018; @awadExaminingAssociationEthnicity2024; @bernardinDisparitiesPediatricOutofHospital2026]. Another study reported significantly higher odds of lay rescuer AED use among Black patients compared with White patients [@toyj.RacialEthnicDisparities2023].
+
+One study reported no significant difference in rates of survival with favourable neurological outcomes across ethnic groups @awadExaminingAssociationEthnicity2024. Another study reported no significant differences in adjusted odds of favourable neurological outcomes among Black patients compared with White patients @puRacialEthnicDisparities2024.
+
+One study reported no significant difference in the odds of survival to hospital discharge for African-American and Hispanic patients compared with White patients @el-assaadAutomatedExternalDefibrillator2018. One study reported minorities had significantly lower adjusted odds of survival to discharge than White patients @suttonRacialEthnicDisparities2023. Four studies reported racial/ethnic disparities in ROSC, with significantly lower rates among Black or minority ethnic patients compared with White patients [@bernardinDisparitiesPediatricOutofHospital2026; @awadExaminingAssociationEthnicity2024; @suttonRacialEthnicDisparities2023; @puRacialEthnicDisparities2024].
+
+## Neighbourhood demographics
+
+Three studies reported lower bystander AED use in predominantly Black neighbourhoods [@starksAssociationNeighborhoodDemographics2017; @riosMeasuringDisparitiesOut2025; @huebingerCommunityDisparitiesOut2021]. One study reported that communities where more than one-third of residents were Hispanic or \>40% of residents' primary language was not English was associated with significantly lower odds of bystander AED use @youngstromCommunitylevelBystanderTreatment2024.
+
+One study reported that Black and Hispanic communities had significantly lower odds of Utstein survival with good neurological outcomes compared to White communities @riosMeasuringDisparitiesOut2025. Another study reported an inverse association between the proportion of Black residents within a neighbourhood and favourable neurological status at discharge @starksAssociationNeighborhoodDemographics2017.
+
+One study reported significantly lower odds of survival to discharge in neighbourhoods with ≥25% compared to \<25% Black residents @starksAssociationNeighborhoodDemographics2017. Two studies reported no significant differences in survival to hospital discharge between predominantly Black and predominantly White communities [@riosMeasuringDisparitiesOut2025; @huebingerCommunityDisparitiesOut2021]. One study reported significantly lower odds of survival to hospital discharge in predominantly Hispanic/Latino neighbourhoods compared with majority-White neighbourhoods @huebingerCommunityDisparitiesOut2021. Another study found no association @riosMeasuringDisparitiesOut2025.
+
+As the proportion of racial/ethnic minority residents within a community increased, rates of ROSC decreased [@bernardinSocialDeterminantsHealth2024; @starksAssociationNeighborhoodDemographics2017].
+
+## Rural vs Urban
+
+Fifteen studies reported on bystander AED use across the rural-urban divide\
+[@omatsuBystanderPlacementAutomated2026; @bernardinDisparitiesPediatricOutofHospital2026; @barryBystanderDefibrillationOutofhospital2024; @barryOutofHospitalCardiacArrest2025; @toyj.RacialEthnicDisparities2023; @jadhavGenderLocationDisparities2021; @brownHealthInequalitiesOutofhospital2026; @smitha.RealityRuralityUnderstanding2024; @nikonowiczp.RuralCardiacArrest2024; @gregersAssociationDegreeUrbanization2023; @grubicn.BystanderinitiatedCardiopulmonaryResuscitation2022; @youngstromCommunitylevelBystanderTreatment2024; @finneyRuralUrbanOutofhospital2023; @mastersonUrbanRuralDifferences2015; @toddUnderuseBystanderDefibrillation2026]. Three studies reported significantly lower rates of bystander AED use for OHCAs occurring in rural areas compared with urban areas [@toyj.RacialEthnicDisparities2023; @gregersAssociationDegreeUrbanization2023; @jadhavGenderLocationDisparities2021], whereas four studies reported significantly higher rates in rural areas [@omatsuBystanderPlacementAutomated2026; @barryBystanderDefibrillationOutofhospital2024; @finneyRuralUrbanOutofhospital2023; @mastersonUrbanRuralDifferences2015]. Another four studies reported no significant differences in bystander AED use between rural and urban areas [@barryOutofHospitalCardiacArrest2025; @nikonowiczp.RuralCardiacArrest2024; @toddUnderuseBystanderDefibrillation2026; @bernardinDisparitiesPediatricOutofHospital2026].
+
+Seven studies reported differences in clinical outcomes across the rural-urban divide [@barryOutofHospitalCardiacArrest2025; @nikonowiczp.RuralCardiacArrest2024; @gregersAssociationDegreeUrbanization2023; @smitha.RealityRuralityUnderstanding2024; @finneyRuralUrbanOutofhospital2023; @grubicn.BystanderinitiatedCardiopulmonaryResuscitation2022; @mastersonUrbanRuralDifferences2015]. Two studies reported that rural areas had significantly lower odds of survival to hospital discharge compared with urban areas [@barryOutofHospitalCardiacArrest2025; @nikonowiczp.RuralCardiacArrest2024]. Two studies reported urban patients were significantly more likely to be discharged alive from hospital than rural patients [@mastersonUrbanRuralDifferences2015; @grubicn.BystanderinitiatedCardiopulmonaryResuscitation2022].
+
+Two studies reported lower rates of survival to hospital discharge with good neurological outcomes in rural communities compared with urban areas [@nikonowiczp.RuralCardiacArrest2024; @grubicn.BystanderinitiatedCardiopulmonaryResuscitation2022]. One study reported higher odds of 30-day survival for urban areas compared with rural areas [@gregersAssociationDegreeUrbanization2023].
+
+Two studies reported poorer ROSC outcomes in rural areas, with increasing remoteness associated with reduced ROSC on hospital arrival [@smitha.RealityRuralityUnderstanding2024; @mastersonUrbanRuralDifferences2015]. Another study found no significant differences in ROSC between urban and rural areas [@finneyRuralUrbanOutofhospital2023].
+
+## Socioeconomic Differences
+
+**Poverty and deprivation**
+
+Four studies examined the association between community-level poverty or deprivation and bystander AED use [@bernardinSocialDeterminantsHealth2024; @bernardinDisparitiesPediatricOutofHospital2026; @youngstromCommunitylevelBystanderTreatment2024; @toddUnderuseBystanderDefibrillation2026]. Two studies reported paediatric OHCAs in communities with the lowest poverty and deprivation had significantly higher odds of bystander AED use than those in more deprived communities [@bernardinSocialDeterminantsHealth2024; @bernardinDisparitiesPediatricOutofHospital2026; @toddUnderuseBystanderDefibrillation2026].
+
+One study reported neurologically-favourable survival rates were significantly lower in neighbourhoods with greater socioeconomic disadvantage @griffisCharacteristicsOutcomesAED2020. Another study of paediatric OHCAs reported that as the poverty level of the community increased, there was a statistically significant decreasing trend in ROSC @bernardinSocialDeterminantsHealth2024.
+
+**Income**
+
+Three studies reported lower bystander AED use in lower-income neighbourhoods [@huebingerCommunityDisparitiesOut2021; @youngstromCommunitylevelBystanderTreatment2024; @griffisCharacteristicsOutcomesAED2020]. Two studies found no significant association between neighbourhood median household income and bystander AED use [@andersenl.w.NeighborhoodCharacteristicsBystander2018; @el-assaadAutomatedExternalDefibrillator2018].
+
+One study reported low-income neighbourhoods had significantly lower adjusted odds of survival to hospital discharge compared with high-income neighbourhoods @huebingerCommunityDisparitiesOut2021. Two studies found no significant association between survival to hospital discharge and neighbourhood income [@youngstromCommunitylevelBystanderTreatment2024; @el-assaadAutomatedExternalDefibrillator2018].
+
+One study reported that per capita income was positively correlated with ROSC but not median household income, and per capita income of \<US\$40,000 had significantly lower odds of achieving sustained ROSC and survival with good neurological function [@youngstromCommunitylevelBystanderTreatment2024].
+
+**Education**
+
+Four studies reported increased educational attainment was associated with increased bystander AED use [@bernardinSocialDeterminantsHealth2024; @huebingerCommunityDisparitiesOut2021; @andersenl.w.NeighborhoodCharacteristicsBystander2018; @griffisCharacteristicsOutcomesAED2020]. Another study reported no significant difference in adjusted odds of AED application per 20% increase in the proportion who had graduated from high school @el-assaadAutomatedExternalDefibrillator2018.
+
+Survival to hospital discharge was reported to have no significant differences among communities with different rates of high school graduation [@el-assaadAutomatedExternalDefibrillator2018; @huebingerCommunityDisparitiesOut2021; @youngstromCommunitylevelBystanderTreatment2024].
+
+One study reported that as the average educational attainment of the community increased, there was a statistically significant increasing trend in ROSC @bernardinSocialDeterminantsHealth2024.
+
+## Witness status
+
+Seven studies reported differences in bystander AED use and type of witness status [@kiguchiPublicAccessDefibrillationSurvival2019; @yamaguchiAutomatedExternalDefibrillator2026; @omatsuBystanderPlacementAutomated2026; @nakagawaFactorsAssociatedProvision2024; @kijimaFactorsAssociatedApplication2026; @makinoFactorsAssociatedAutomated2026; @fujieDispatcherInstructionsFacilitate2014]. Three studies reported lower bystander AED use among family-witnessed OHCAs compared with other witnessed OHCAs [@fujieDispatcherInstructionsFacilitate2014; @kiguchiPublicAccessDefibrillationSurvival2019; @omatsuBystanderPlacementAutomated2026; @kijimaFactorsAssociatedApplication2026]. Two studies found no significant difference in odds of AED use between family-witnessed and unwitnessed OHCAs [@yamaguchiAutomatedExternalDefibrillator2026; @nakagawaFactorsAssociatedProvision2024]. One study reported that friend/colleague-witnessed OHCAs had significantly lower odds of AED placement by bystanders compared with OHCAs witnessed by others @omatsuBystanderPlacementAutomated2026. Another reported no significant difference in odds for friend-witnessed OHCAs compared with unwitnessed OHCAs @yamaguchiAutomatedExternalDefibrillator2026.
+
+One study reported that OHCAs witnessed by family or others had significantly higher odds of favourable neurological outcomes compared with unwitnessed OHCAs, and no differences were observed between friends or passerby-witnessed OHCA compared to unwitnessed OHCAs @yamaguchiAutomatedExternalDefibrillator2026. Another study reported that significantly more non-family-witnessed OHCAs had favourable neurological survival than family-witnessed OHCAs @fujieDispatcherInstructionsFacilitate2014.
+
+\bigskip
+
+```{r}
+#| echo: false
+#| results: asis
+#| message: false
+#| warning: false
+
+library(openxlsx)
+
+is_pdf <- knitr::is_latex_output()   
+
+
+data <- openxlsx::read.xlsx(
+  "Data_Extraction_Table.xlsx",
+  sheet = 1,
+  cols = 1:5,              
+  colNames = TRUE,
+  check.names = FALSE,
+  skipEmptyRows = TRUE,    
+  skipEmptyCols = FALSE
+)
+
+
+decode <- function(x) {
+  x <- gsub("_x000D_", "", x, fixed = TRUE)
+  codes <- gregexpr("&#[0-9]+;", x)
+  regmatches(x, codes) <- lapply(regmatches(x, codes), function(m) {
+    vapply(as.integer(gsub("[^0-9]", "", m)), intToUtf8, character(1))
+  })
+  x
+}
+
+names(data) <- gsub("\\.", " ", names(data))
+names(data) <- decode(names(data))
+
+
+wrap_slash <- function(x) {
+  if (is_pdf) gsub("/", "\\BTslash{}", x, fixed = TRUE) else x
+}
+
+
+headings <- c(
+  "ROSC:",
+  "AED Use:",
+  "Population/Area Characteristics:",
+  "Survival to hospital discharge:",
+  "Survival to discharge:",
+  "Neurological outcome:",
+  "30-day Survival:",
+  "Survival with a favourable functional status:",
+  "Survival with favourable neurological outcomes:",
+  "Survival with favourable neurologic outcomes:",
+  "Survival to discharge with Good Cerebral Function:",
+  "Survival with good neurological outcomes:",
+  "Survival with neurologically favourable outcomes:"
+)
+
+
+format_cell <- function(x) {
+
+  if (is.na(x)) return("")
+
+  x <- decode(as.character(x))
+
+  
+  x <- gsub("\r\n|\r", "\n", x)
+  x <- trimws(x)   
+
+  
+  x <- gsub("|", "\\|", x, fixed = TRUE)
+
+  
+  x <- gsub("<", "\\<", x, fixed = TRUE)
+
+  for (heading in headings) {
+    x <- gsub(heading, paste0("**", heading, "**"), x, fixed = TRUE)
+  }
+
+  
+  br <- if (is_pdf) " \\newline{} " else "<br>"
+  gsub("\n", br, wrap_slash(x), fixed = TRUE)
+}
+
+
+for (i in 2:5) {
+  data[[i]] <- vapply(data[[i]], format_cell, character(1))
+}
+
+
+data[[1]] <- vapply(
+  data[[1]],
+  function(x) {
+
+    if (is.na(x) || !nzchar(trimws(x))) {
+      return("")
+    }
+
+    x <- trimws(decode(as.character(x)))
+
+ 
+    if (startsWith(x, "@")) {
+      return(paste0("[", x, "]"))
+    }
+
+    return(x)
+  },
+  character(1)
+)
+
+
+store_cell <- function(row, col, text) {
+  cat("\n\n```{=latex}\n\\BTcell{", row, "}{", col, "}{%\n```\n\n",
+      "`\\relax{}`{=latex}", text,
+      "\n\n```{=latex}\n}\n```\n\n",
+      sep = "")
+}
+
+if (is_pdf) {
+  for (j in seq_along(data)) store_cell(0, j, wrap_slash(names(data)[j]))
+
+  for (i in seq_len(nrow(data))) {
+    for (j in seq_along(data)) store_cell(i, j, data[i, j])
+  }
+}
+```
+
+```{r}
+#| label: tbl-characteristics
+#| tbl-cap: "This table summarises the characteristics of the included studies including country of origin and study design, population and setting, AED use definition, and AED use and clinical outcomes measured."
+#| tbl-colwidths: [12, 13, 13, 12, 50]
+#| echo: false
+#| results: asis
+
+
+widths     <- c(12, 13, 13, 12, 50) / 100
+text_size <- "\\fontsize{7}{9}\\selectfont"  # "\\small" or "\\footnotesize" saves pages
+keep_lines <- 10              # keeps short cells whole; 1 = split anywhere
+
+if (is_pdf) {
+
+  stopifnot(length(widths) == ncol(data))
+
+  cat("\n\n```{=latex}\n",
+      "\\begingroup", text_size, "\\BTkeeplines=", keep_lines, "\\relax\n",
+      "\\BTcolumns{", paste(widths, collapse = ","), "}\n",
+      "\\begin{longtable}{|",
+      paste0("G{", seq_along(widths), "}|", collapse = ""), "}\n",
+      "\\BTheader\n\\endfirsthead\n",
+      "\\BTheader\n\\endhead\n",
+      "\\BTfoot\n\\endfoot\n",
+      "\\endlastfoot\n",
+      paste0("\\BTrow{", seq_len(nrow(data)), "}", collapse = "\n"), "\n",
+      "\\end{longtable}\n\\endgroup\n",
+      "```\n\n",
+      sep = "")
+
+} else {
+
+  make_table_row <- function(values) {
+    paste0("| ", paste(as.character(values), collapse = " | "), " |")
+  }
+
+  cat("\n\n")
+  cat(make_table_row(names(data)), "\n")
+  cat("|:---|:---|:---|:---|:---|\n")
+  for (i in seq_len(nrow(data))) {
+    cat(make_table_row(data[i, ]), "\n")
+  }
+  cat("\n\n")
+}
+```
+
+```{=tex}
+\begingroup
+\scriptsize
+```
+**Abbreviations:** AED, automated external defibrillator; CPR, cardiopulmonary resuscitation; BCPR, bystander cardiopulmonary resuscitation; DNR, do not resuscitate; ED, emergency department; EMS, emergency medical services; OHCA, out-of-hospital cardiac arrest; POHCA, paediatric out-of-hospital cardiac arrest; PAD, public access defibrillation; ROSC, return of spontaneous circulation; VF, ventricular fibrillation; AOR, adjusted odds ratio; OR, odds ratio; RR, risk ratio (relative risk); CI, confidence interval; IQR, interquartile range; NS, not significant; US, United States; NSW, New South Wales; BC, British Columbia; PI, Pacific Islander. \endgroup
+
+\newpage
+
+# Discussion
+
+AEDs are critical for improving OHCA survival rates worldwide, but their low usage rates are likely significantly undermining their effectiveness @brayHowCanWe2026. This scoping review was conducted to identify literature examining the impact of different patient, bystander, and neighbourhood characteristics on bystander AED use. I highlighted the extensive literature examining various characteristics associated with bystander AED use, but the substantial heterogeneity in study designs, reported outcomes, and statistical analyses makes comparisons between studies challenging.
+
+**Clinical relevance of review finding:**
+
+Our findings suggested females may have lower bystander AED use, though results were inconsistent. The trend was most reliable in public OHCAs among adolescents and adults. The majority of studies reported no significant differences in survival outcomes among females compared to males. Lower rates of AED use in females may be due to fear of exposing a female patient's chest. Studies have found respondents tend to hesitate to help due to concerns about physical contact and accusations of sexual harassment [@permanPublicPerceptionsWhy2019; @alqudahKnowledgeAttitudesCardiopulmonary2025; @sheltonExaminingImpactLayperson2024; @chengFactorsAnalysisLower2025]. Additionally, the differences in bystander AED use may reflect the lack of female mannequins available for basic life support (BLS) training. One simulation study has reported the use of torsos with breasts led to drastically lower correct use of AEDs (31.3 % vs. 98.8 %), and another found rescuers removed significantly more clothing from males [@herrero-izquierdoFemaleAnatomicalManikins2025; @kramerDoesSexSimulated2015]. Expansion of female mannequins and education surrounding AED use on females is needed to improve outcomes.
+
+Our findings report bystander AED use being more likely in younger rather than older adults. Conversely, in paediatric populations, younger children were repeatedly less likely to receive bystander AED use. Increasing age was associated with lower odds of ROSC and survival to hospital discharge. In the paediatric population, clinical outcomes varied more, with some evidence of reduced ROSC and survival in younger children. This trend may be explained by a lack of knowledge about AED use on infants or a worry that they may harm the paediatric patient, though the evidence base is weak @angelineSidelineSupportAutomatic2026. Further research is needed to better understand why AED use is lower within these populations.
+
+Bystander AED use was consistently lower in predominantly Black and Hispanic neighbourhoods than in predominantly White neighbourhoods, and communities with higher proportions of racial/ethnic minority residents generally experienced poorer clinical outcomes. Such differences in outcomes and AED use may reflect structural racism, leading to reduced provision of AEDs and training [@zahraHealthInequalitiesCardiopulmonary2024; @garciaRacialEthnicDifferences2022; @sassonBarriersCalling9112015]. Language barriers may also impede access to BLS training @owenAssociationRaceSocioeconomic2018. Providing targeted BLS training in these communities in their native language and investing in more AEDs may reduce barriers to AED use [@schnaubeltBLSCoursesRefugees2022; @zahraHealthInequalitiesCardiopulmonary2024]
+
+Bystander AED use across the rural-urban divide was very inconsistent. In contrast, survival to hospital discharge, 30-day survival, and ROSC were consistently reported to be lower in rural areas. Higher AED use in rural areas may be due to closer communities where bystanders are more likely to know the patient and hence apply an AED, though more research needs to be conducted exploring differences in attitudes and willingness to perform CPR in urban and rural regions @zahraHealthInequalitiesCardiopulmonary2024. Studies reporting lower AED use in rural areas could also be explained by lower AED availability in these areas @deakinUnderutilisationPublicAccess2018. More needs to be done to increase the availability of AEDs in rural communities and to expand BLS training, with specific guidance for rural areas, especially as response times are consistently longer in these areas [@alruwailiPrehospitalTimeInterval2022; @alanazyFactorsImpactingPatient2019].
+
+Higher rates of bystander AED use, improved ROSC and neurological outcomes were associated with lower poverty, higher income, higher educational attainment, and lower unemployment. These findings may be explained by reports that recognition of an AED was more common among those who completed college, had English as their first language or earned \>US\$40,000 per year @weinerSocioeconomicDisparitiesKnowledge2010. In addition, these findings may be due to reduced availability of AEDs within these communities [@brownAreThereDisparities2022; @burgoineAutomatedExternalDefibrillator2024; @dickerRelationshipSocioeconomicFactors2019]. AED training increases awareness and willingness to use AEDs [@smithBarriersFacilitatorsPublic2017], and annual CPR mass training initiatives have been reported to cover fewer areas with higher levels of deprivation @hawkesCharacteristicsRestartHeart2021. Therefore, I propose that targeting deprived areas with BLS training and improving access to AEDs may increase bystander AED use and improve clinical outcomes in those communities.
+
+ILCOR has previously stated that multifaceted system-wide interventions should be initiated to reduce structural biases or discrimination and to increase BLS training for all populations @berg2023InternationalConsensus2023. Data from this scoping review supports these recommendations, and I suggest targeting Black and Hispanic neighbourhoods, rural areas and neighbourhoods with higher poverty, lower incomes, lower educational attainment, and higher unemployment.
+
+**Strengths and limitations:**
+
+This scoping review is the first to systematically map the literature on all patient, bystander and neighbourhood characteristics impacting AED use. This review was limited by the heterogeneity of the included sources, largely reflecting the absence of standardised reporting frameworks in OHCA registries worldwide. Bystander AED use was undefined in seventeen studies [@brownHealthInequalitiesOutofhospital2026; @bernardinDisparitiesPediatricOutofHospital2026; @nikonowiczp.RuralCardiacArrest2024; @ishiim.SexAgeBasedDisparities2023; @rajand.OutcomesOutofhospitalCardiac2023; @gregersAssociationDegreeUrbanization2023; @riyapanComparisonPrehospitalManagement2023; @huebingerCommunityDisparitiesOut2021; @suzukiLeftdigitBiasOuthospital2024; @finneyRuralUrbanOutofhospital2023; @mateo-rodriguezPersistentGenderGaps2022; @fujieDispatcherInstructionsFacilitate2014; @kiguchiOutofhospitalCardiacArrest2020; @riosMeasuringDisparitiesOut2025; @mastersonUrbanRuralDifferences2015; @starksAssociationNeighborhoodDemographics2017; @paratzSexDisparitiesBystander2024]. When defined, variations existed in definitions of bystander AED use, alongside inconsistent classifications of rural and urban settings. Differences in inclusion and exclusion criteria further limited comparability between studies. Possible confounding factors may also explain the reported findings. For instance, lower AED use in family-witnessed OHCA may reflect a greater likelihood of OHCA occurring in the home, where AED accessibility is typically lower @fredmanUseGeographicInformation2017. Likewise, the association of arrest locations with AED use may be influenced by AED availability. Although studies frequently reported adjusted odds ratios, adjustment variables differed, hence limiting direct comparisons. Other studies reported alternative statistical methods, including relative risks and correlations, further obfuscating comparisons. Within the included studies twenty one were from the US [@bernardinSocialDeterminantsHealth2024; @bernardinDisparitiesPediatricOutofHospital2026; @toyj.RacialEthnicDisparities2023; @johnsonDemographicsBystanderCPR2014; @el-assaadAutomatedExternalDefibrillator2018; @awadExaminingAssociationEthnicity2024; @grunauPublicAccessDefibrillators2020; @jadhavGenderLocationDisparities2021; @huebingerr.SexAgeBasedDisparities2026; @puRacialEthnicDisparities2024; @nikonowiczp.RuralCardiacArrest2024; @suttonRacialEthnicDisparities2023; @grubicn.BystanderinitiatedCardiopulmonaryResuscitation2022; @huebingerCommunityDisparitiesOut2021; @youngstromCommunitylevelBystanderTreatment2024; @riosMeasuringDisparitiesOut2025; @andersenl.w.NeighborhoodCharacteristicsBystander2018; @starksAssociationNeighborhoodDemographics2017; @blewerSexDifferencesReceipt2024; @thompsonGenderDifferencesDefibrillator2025; @griffisCharacteristicsOutcomesAED2020] and ten from Japan [@kiguchiPublicAccessDefibrillationSurvival2019; @yamaguchiAutomatedExternalDefibrillator2026; @omatsuBystanderPlacementAutomated2026; @nakagawaFactorsAssociatedProvision2024; @kijimaFactorsAssociatedApplication2026; @kiyoharaGenderDisparitiesApplication2020; @makinoFactorsAssociatedAutomated2026; @suzukiLeftdigitBiasOuthospital2024; @fujieDispatcherInstructionsFacilitate2014; @ishiim.SexAgeBasedDisparities2023], potentially biasing the review's findings toward these countries demographics and neighbourhood characteristics. Finally, the title and abstract screening, full-text screening, and data extraction were all conducted by a single reviewer; therefore, relevant studies may have been missed or incorrectly included during the screening and extraction process.
+
+\newpage
+
+**Research gap:**
+
+The Utstein OHCA Resuscitation Registry Template aims to standardise data collection to enable research, evaluation, and comparisons of systems of care @brayCardiacArrestCardiopulmonary2024. Despite the vast majority of studies using data from Utstein-style Out-of-Hospital Cardiac Arrest Resuscitation Registries, there is still substantial variability in how outcomes are reported. ILCOR acknowledges this, stating that variation is still seen in case inclusion criteria, variable definitions, coding, and reporting [@siddiquiAdvancingOutofHospitalCardiac2024; @brayCardiacArrestCardiopulmonary2024]. I suggest that ILCOR standardise reporting from these registries, enabling more accurate comparisons between studies to inform future guidelines. In addition, more research is needed in African and South American countries to identify disparities in bystander AED use across these regions.
+
+**Conclusion:**
+
+In this scoping review, female sex, older adults, younger children, family-member witnessed, black and Hispanic neighbourhoods, higher poverty, lower incomes, lower educational attainment, and higher unemployment were associated with lower bystander AED use and worse clinical outcomes. However, heterogeneity in study designs and reported outcomes meant there was little consensus across these findings. Optimising cardiopulmonary resuscitation training within these neighbourhoods, expanding female mannequin use within training and expanding AED distribution are needed to improve AED use.
+
+\newpage
+
+# References {.unnumbered}
+
+::: {#refs}
+:::
+
+\clearpage
+
+## Supplementary Material {#sec-supplementary}
+
+```{=tex}
+\begin{table}[H]
+\end{table}
+```
+```{=tex}
+\begin{table}[htbp]
+\centering
+\footnotesize
+\begin{tabular}{|p{0.07\linewidth}|p{0.87\linewidth}|}
+\hline
+\multicolumn{2}{|c|}{{\normalsize\bfseries\rule{0pt}{2ex}Ovid MEDLINE(R) ALL Search Strategy}} \\
+\hline
+1 & exp Out-of-Hospital Cardiac Arrest/ \\
+\hline
+2 & Out of hospital cardiac arrest*.mp. \\
+\hline
+3 & OHCA* or OOHCA*).mp. \\
+\hline
+4 & Public access defibrill*.mp. \\
+\hline
+5 & (AED or Automated external defibrill*).mp. \\
+\hline
+6 & exp cardiopulmonary resuscitation/ or advanced cardiac life support/ \\
+\hline
+7 & exp Sex/ \\
+\hline
+8 & Gender*.mp. \\
+\hline
+9 & exp socioeconomic factors/ or economic factors/ or economic stability/ or housing instability/ or economic status/ or poverty/ or poverty areas/ or social class/ or low socioeconomic status/ or social mobility/ or social factors/ \\
+\hline
+10 & exp ethnicity/ or "hispanic or latino"/ or mexican americans/ \\
+\hline
+11 & exp racial groups/ or "american indian or alaska native"/ or asian/ or "black or african american"/ or mexican americans/ or "native hawaiian or pacific islander"/ or white/ \\
+\hline
+12 & exp health inequities/ or gender equity/ or health status disparities/ or healthcare disparities/ or socioeconomic disparities in health/ \\
+\hline
+13 & exp population/ or rural population/ or suburban population/ or urban population/ \\
+\hline
+14 & exp epidemiologic factors/ or age factors/ or "age of onset"/ or maternal age/ or advanced maternal age/ or bias/ or observer variation/ or selection bias/ or causality/ or precipitating factors/ or protective factors/ or risk factors/ or heart disease risk factors/ or cardiometabolic risk factors/ or obesity paradox/ or comorbidity/ or multimorbidity/ or confounding factors, epidemiologic/ or effect modifier, epidemiologic/ or cohort effect/ or healthy worker effect/ or placebo effect/ or nocebo effect/ or race factors/ or reproductive history/ or sex factors/ \\
+\hline
+15 & rural*.mp. \\
+\hline
+16 & urban*.mp. \\
+\hline
+17 & exp "Social Determinants of Health"/ \\
+\hline
+18 & exp Healthcare Disparities/ \\
+\hline
+19 & suburban*.mp. \\
+\hline
+20 & 7 or 8 or 9 or 10 or 11 or 12 or 13 or 14 or 15 or 16 or 17 or 18 or 19 \\
+\hline
+21 & 1 or 2 or 3 \\
+\hline
+22 & 4 or 5 or 6 \\
+\hline
+23 & 20 and 21 and 22 \\
+\hline
+\end{tabular}
+\caption{Ovid MEDLINE(R) ALL Search Strategy}
+\label{tbl-medline}
+\end{table}
+```
+```{=tex}
+\begin{table}[htbp]
+\centering
+\footnotesize
+\begin{tabular}{|p{0.07\linewidth}|p{0.87\linewidth}|}
+\hline
+\multicolumn{2}{|c|}{{\normalsize\bfseries\rule{0pt}{2ex}Embase Classic+Embase Search Strategy}} \\
+\hline
+1 & exp "out of hospital cardiac arrest"/ \\
+\hline
+2 & Out of hospital cardiac arrest.mp. \\
+\hline
+3 & (OHCA* or OOHCA*).mp. \\
+\hline
+4 & Public access defibrill*.mp. \\
+\hline
+5 & exp automated external defibrillator/ \\
+\hline
+6 & (AED or automated external defibrill*).mp. \\
+\hline
+7 & exp resuscitation/ \\
+\hline
+8 & cardiopulmonary resuscitation.mp. \\
+\hline
+9 & exp sex/ \\
+\hline
+10 & exp gender/ \\
+\hline
+11 & exp socioeconomics/ \\
+\hline
+12 & exp ethnicity/ \\
+\hline
+13 & exp ancestry group/ \\
+\hline
+14 & exp health disparity/ \\
+\hline
+15 & exp population/ or exp rural population/ or exp suburban population/ or exp urban population/ \\
+\hline
+16 & exp epidemiology/ \\
+\hline
+17 & rural*.mp. \\
+\hline
+18 & urban*.mp. \\
+\hline
+19 & exp "social determinants of health"/ \\
+\hline
+20 & exp health disparity/ \\
+\hline
+21 & suburban*.mp. \\
+\hline
+22 & 9 or 10 or 11 or 12 or 13 or 14 or 15 or 16 or 17 or 18 or 19 or 20 or 21 \\
+\hline
+23 & 1 or 2 or 3 \\
+\hline
+24 & 4 or 5 or 6 or 7 or 8 \\
+\hline
+25 & 22 and 23 and 24 \\
+\hline
+26 & limit 25 to (article or article in press) \\
+\hline
+\end{tabular}
+\caption{Embase Classic+Embase Search Strategy}
+\label{tbl-embase}
+\end{table}
+```
+```{=tex}
+\begin{table}[htbp]
+\centering
+\footnotesize
+\begin{tabular}{|p{0.07\linewidth}|p{0.87\linewidth}|}
+\hline
+\multicolumn{2}{|c|}{{\normalsize\bfseries\rule{0pt}{2ex}Cochrane Search Strategy}} \\
+\hline
+1 & MeSH descriptor: [Out-of-Hospital Cardiac Arrest] explode all trees \\
+\hline
+2 & Out of hospital cardiac arrest* \\
+\hline
+3 & "OHCA" or "OOHCA" \\
+\hline
+4 & Public access NEXT defibrill* \\
+\hline
+5 & AED \\
+\hline
+6 & Automatic external NEXT defibrill* \\
+\hline
+7 & MeSH descriptor: [Cardiopulmonary Resuscitation] explode all trees \\
+\hline
+8 & MeSH descriptor: [Sex] explode all trees \\
+\hline
+9 & Gender* \\
+\hline
+10 & MeSH descriptor: [Socioeconomic Factors] explode all trees \\
+\hline
+11 & MeSH descriptor: [Ethnicity] explode all trees \\
+\hline
+12 & MeSH descriptor: [Racial Groups] explode all trees \\
+\hline
+13 & MeSH descriptor: [Health Inequities] explode all trees \\
+\hline
+14 & MeSH descriptor: [Population] explode all trees \\
+\hline
+15 & MeSH descriptor: [Epidemiologic Factors] explode all trees \\
+\hline
+16 & rural* \\
+\hline
+17 & urban* \\
+\hline
+18 & MeSH descriptor: [Social Determinants of Health] explode all trees \\
+\hline
+19 & MeSH descriptor: [Healthcare Disparities] explode all trees \\
+\hline
+20 & suburban* \\
+\hline
+21 & \#1 or \#2 or \#3 \\
+\hline
+22 & \#4 or \#5 or \#6 or \#7 \\
+\hline
+23 & \#8 or \#9 or \#10 or \#11 or \#12 or \#13 or \#14 or \#15 or \#16 or \#17 or \#18 or \#19 or \#20 \\
+\hline
+24 & \#21 and \#22 and \#23 \\
+\hline
+\end{tabular}
+\caption{Cochrane Search Strategy}
+\label{tbl-cochrane}
+\end{table}
+```
+```{=tex}
+\begin{table}[htbp]
+\centering
+\footnotesize
+\begin{tabular}{|p{0.07\linewidth}|p{0.87\linewidth}|}
+\hline
+\multicolumn{2}{|c|}{{\normalsize\bfseries\rule{0pt}{2ex}Web of Science Search Strategy}} \\
+\hline
+1 & TS=("out of hospital cardiac arrest*" OR "out-of-hospital cardiac arrest*" OR OHCA* OR OOHCA*) \\
+\hline
+ & AND \\
+\hline
+2 & TS=("public access defibrill*" OR AED OR "automated external defibrill*" OR defibrillator* OR "cardiopulmonary resuscitation" OR CPR) \\
+\hline
+ & AND \\
+\hline
+3 & TS=(sex OR gender* OR "socioeconomic factor*" OR "economic factor*" OR "economic stabilit*" OR "economic status" OR "socioeconomic status" OR "social factor*" OR ethnicit* OR "racial group*" OR "health inequit*" OR "gender equity" OR "health status disparit*" OR "healthcare disparit*" OR "socioeconomic disparit*" OR population OR "rural population" OR "suburban population" OR "urban population" OR "epidemiologic factor" OR rural* OR urban* OR suburban* OR "social determinants of health" OR "healthcare disparity*") \\
+\hline
+\end{tabular}
+\caption{Web of Science Search Strategy}
+\label{tbl-webofscience}
+\end{table}
+```
+\newpage
+
+## Supplementary Table {#Tbl-supplementary}
+
+All data extracted from the included studies was initially extracted using a tailor made data extraction table from rayyan systematic review software. Due to the tables size, I was unable to include it in the reports supplementary material, hence a link to a github HTML searchable version of the full table is available [here](https://joewomersley02-blip.github.io/Supplementary_Table/)
+
+## **Acknowledging use of GAITs**
+
+As approved in my SSC2 Protocol, Microsoft Copilot and Grammarly were used to adjust grammar, sentence flow and suggest rephrasing where needed. This is predominantly used to help with learning differences and neurodivergences that make the aforementioned more challenging. No identifiable data or other confidential details will be shared. Full sentences or paragraphs were not generated by AI and any edited text was fully reviewed by myself.
+
+Grammarly Version 1.219.1 was used for basic spell checking, and to improve grammar and sentence clarity for the main text.
+
+Microsoft Copilot Service version 2.20261230.25.0 was used to improve and create code. The code used and full Quarto document for this project can be found here. As the tables and figures themselves were not generated in any way by AI, a citation was not included in the figure legends of Table 2 and Figure 1, however for completeness i have ensured to references Copilot in the reference list and acknowledged its use here @zotero-item-2262.
